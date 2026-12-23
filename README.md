@@ -1,4 +1,10 @@
-# SitDown - Human-Computer Interaction Project
+# SitDown
+
+Archived Expo prototype and HCI study for finding cafés that suit work and study. The team explored a map-first experience with search, filters, café details and booking.
+
+![Navigation map for the high-fidelity SitDown prototype](docs/previews/navigation-map.png)
+
+[High-fidelity prototype report](04_HIGH_FIDELITY_PROTOTYPESt.pdf) · [Usability testing](05_HIGHFI_USABILITY_TESTING.pdf) · [Upstream project](https://github.com/Tornierm/HCI-Project)
 
 ## Table of Contents
 1. [Overview](#overview)
